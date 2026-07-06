@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: boring-pooja-df94096b5b-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: boring-pooja-df94096b5b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
